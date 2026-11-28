@@ -7,6 +7,7 @@ jobs:
     update-readme-with-blog:
         name: Update this repo's README with latest blog posts
         runs-on: ubuntu-latest
+        timeout-minutes: 5
         permissions:
             contents: write
         steps:
@@ -15,3 +16,5 @@ jobs:
               with:
                 max_post_count: "4"
                 feed_list: "https://matakov.com/feed/"
+                retry_count: "3"
+                retry_wait_time: "10"
