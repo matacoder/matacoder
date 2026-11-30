@@ -45,10 +45,10 @@ for how that works and what people say about it.
 I blog about engineering leadership, AI-assisted development and the unglamorous parts of being a CTO:
 
 <!-- BLOG-POST-LIST:START -->
+- [Локальная LLM на одной RTX 3090: пять моделей, скорость и делегирование задач от Claude](https://matakov.com/lokalnaya-llm-rtx-3090/)
 - [Agent Deck: рой агентов, локальные модели и файловый менеджер](https://matakov.com/agent-deck-obnovleniya/)
 - [Agent Deck: AI-агенты на VPS с доступом из браузера](https://matakov.com/agent-deck/)
 - [Когда Claude блокируют: запасные инструменты Codex и Kimi](https://matakov.com/claude-codex-kimi/)
-- [Интернет фрагментируется: зачем бизнесу собственная Gitea](https://matakov.com/internet-fragmentiruetsya-gitea/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [matakov.com](https://matakov.com) — and short, practical notes for tech leads in my
