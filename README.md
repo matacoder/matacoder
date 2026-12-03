@@ -45,10 +45,10 @@ for how that works and what people say about it.
 I blog about engineering leadership, AI-assisted development and the unglamorous parts of being a CTO:
 
 <!-- BLOG-POST-LIST:START -->
+- [Локальная LLM разбирает мою почту с 2009 года: три ящика, ~1 000 результатов в час на одной RTX 3090](https://matakov.com/lokalnaya-llm-razbor-pochty/)
+- [Qwen3.8-Flash-Next 125B на одной RTX 3090: 50 tok/s и 245K токенов контекста за 100 секунд](https://matakov.com/lokalnaya-llm-qwen-flash-next-rtx-3090/)
 - [Рецепты локальных моделей в DeckAway: RTX от 24 ГБ и Mac от 16 ГБ](https://matakov.com/deckaway-lokalnye-modeli/)
 - [Локальные языковые модели на MacBook Air M1 с 16 ГиБ](https://matakov.com/lokalnaya-llm-mac-m1-16gb/)
-- [Локальная LLM на одной RTX 3090: пять моделей, скорость и делегирование задач от Claude](https://matakov.com/lokalnaya-llm-rtx-3090/)
-- [Agent Deck: рой агентов, локальные модели и файловый менеджер](https://matakov.com/agent-deck-obnovleniya/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [matakov.com](https://matakov.com) — and short, practical notes for tech leads in my
