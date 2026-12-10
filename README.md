@@ -45,10 +45,10 @@ for how that works and what people say about it.
 I blog about engineering leadership, AI-assisted development and the unglamorous parts of being a CTO:
 
 <!-- BLOG-POST-LIST:START -->
+- [Как починить Apple Books, если скачанные книги не открываются без интернета](https://matakov.com/apple-books-offline-epub/)
 - [Qwen4-35B-A3B на одной RTX 3090: 40 tok/s на 256K, контекст до 1M и сравнение с Flash-Next](https://matakov.com/qwen4-35b-a3b-rtx-3090/)
 - [Локальная LLM разбирает мою почту с 2009 года: три ящика, ~1 000 результатов в час на одной RTX 3090](https://matakov.com/lokalnaya-llm-razbor-pochty/)
 - [Qwen3.8-Flash-Next 125B на одной RTX 3090: 50 tok/s и 245K токенов контекста за 100 секунд](https://matakov.com/lokalnaya-llm-qwen-flash-next-rtx-3090/)
-- [Рецепты локальных моделей в DeckAway: RTX от 24 ГБ и Mac от 16 ГБ](https://matakov.com/deckaway-lokalnye-modeli/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [matakov.com](https://matakov.com) — and short, practical notes for tech leads in my
