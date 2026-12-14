@@ -45,10 +45,10 @@ for how that works and what people say about it.
 I blog about engineering leadership, AI-assisted development and the unglamorous parts of being a CTO:
 
 <!-- BLOG-POST-LIST:START -->
+- [Qwen4-35B-A3B Heretic в Basalt на одной RTX 3090: 150–176 tok/s, контекст 256K и 6 прямых отказов из 40](https://matakov.com/qwen4-heretic-basalt-rtx-3090/)
 - [Vocapeek: карточки со словами в углу экрана. Переезд с Electron на Tauri и установщик в 3 МБ](https://matakov.com/vocapeek-electron-tauri/)
 - [Как починить Apple Books, если скачанные книги не открываются без интернета](https://matakov.com/apple-books-offline-epub/)
 - [Qwen4-35B-A3B на одной RTX 3090: 40 tok/s на 256K, контекст до 1M и сравнение с Flash-Next](https://matakov.com/qwen4-35b-a3b-rtx-3090/)
-- [Локальная LLM разбирает мою почту с 2009 года: три ящика, ~1 000 результатов в час на одной RTX 3090](https://matakov.com/lokalnaya-llm-razbor-pochty/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [matakov.com](https://matakov.com) — and short, practical notes for tech leads in my
